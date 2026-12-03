@@ -1,8 +1,8 @@
 {
-  "version": "1.9.29",
-  "tag": "v1.9.29",
-  "apk": "https://github.com/Dylan-box/javis-release/releases/download/v1.9.29/javis-1.9.29.apk",
-  "size": 18909286,
-  "published": "2026-11-18T19:30:00Z",
-  "notes": "1.9.29：语音助手换成会动的长草颜团子（草叶摆动、眨眼、呼吸）；1.9.28：农历星座今日运势、语音清空账单、腰围判身形、周报可增删。"
+  "version": "2.0.0",
+  "tag": "v2.0.0",
+  "apk": "https://github.com/Dylan-box/javis-release/releases/download/v2.0.0/javis-2.0.0.apk",
+  "size": 20351986,
+  "published": "2026-12-03T11:41:20Z",
+  "notes": "2.0.0：连续记录（读书+记账两条链不断）、睡前回执与 AI 点评、读完一篇可顺手讲一遍、总览按时间段给语音入口、语音形象四只可切换；覆盖安装不动数据。"
 }
